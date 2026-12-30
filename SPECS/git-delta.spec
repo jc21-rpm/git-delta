@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 
 Name:           git-delta
-Version:        0.25.0
+Version:        0.26.2
 Release:        1%{?dist}
 Summary:        Syntax-highlighting pager for git
 Group:          Applications/System
@@ -37,6 +37,9 @@ rm -rf %{buildroot}
 /usr/bin/delta
 
 %changelog
+* Wed Dec 30 2026 Jamie Curnow <jc@jc21.com> - 0.26.2-1
+- v0.26.2
+
 * Sat Dec 19 2026 Jamie Curnow <jc@jc21.com> - 0.25.0-1
 - v0.25.0
 
